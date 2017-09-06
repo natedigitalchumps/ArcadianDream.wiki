@@ -15,3 +15,4 @@ Here is a list of possible Mobile VR Controllers.
     * https://www.vr-iphone.com/2016/04/iphone-vr-game-controller/
     * https://www.amazon.com/vr-bluetooth-controller-ios/s?ie=UTF8&page=1&rh=i%3Aaps%2Ck%3Avr%20bluetooth%20controller%20ios
     * https://www.vr-iphone.com/2016/07/ios-vr-game-controller-guide/
+    * https://thevrking.com/android-ios-controller/
