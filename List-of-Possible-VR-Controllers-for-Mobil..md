@@ -11,7 +11,7 @@ Here is a list of possible Mobile VR Controllers.
 * [Occipital Bridge Controller](https://bridge.occipital.com)
     * Good: Made for VR, Released
     * Bad: iOS, only maybe be expensive (we cannot get just the Controller).
-* Other
+* Other (Just quick search I have found, need to break down)
     * https://www.vr-iphone.com/2016/04/iphone-vr-game-controller/
     * https://www.amazon.com/vr-bluetooth-controller-ios/s?ie=UTF8&page=1&rh=i%3Aaps%2Ck%3Avr%20bluetooth%20controller%20ios
     * https://www.vr-iphone.com/2016/07/ios-vr-game-controller-guide/
