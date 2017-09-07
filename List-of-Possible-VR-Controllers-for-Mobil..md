@@ -14,6 +14,14 @@ Here is a list of possible Mobile VR Controllers.
 * [Lignum Remoria VR iOS Game Controller](http://remoriavr.com/website/)
     * Good: ??
     * Bad: Unreleased
+* [Kingear VR Controller](https://www.amazon.com/Controller-KINGEAR-Universal-Bluetooth-Compatible/dp/B01MQXMSKB/ref=sr_1_4?ie=UTF8&qid=1504804640&sr=8-4&keywords=vr+bluetooth+controller+ios)
+    * Good: Cheap, Cross-Platform, good reviews on Amazon, doubles as game controller
+    * Bad: Off Brand.
+* [Kingear VR Controller 2](https://www.amazon.com/KINGEAR-Wireless-Bluetooth-Gamepad-Controller/dp/B074HBHC81/ref=sr_1_5?ie=UTF8&qid=1504804640&sr=8-5&keywords=vr+bluetooth+controller+ios)
+    * Good: Cheap, Cross-Platform, good reviews on Amazon, doubles as game controller
+    * Bad: Off Brand.
+
+
 * Other (Just quick search I have found, need to break down)
     * https://www.vr-iphone.com/2016/04/iphone-vr-game-controller/
     * https://www.amazon.com/vr-bluetooth-controller-ios/s?ie=UTF8&page=1&rh=i%3Aaps%2Ck%3Avr%20bluetooth%20controller%20ios
