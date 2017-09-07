@@ -26,6 +26,6 @@ Here is a list of possible Mobile VR Controllers.
 * [Acgam R1](https://www.amazon.com/Bluetooth-Wireless-Gamepad-Controller-Joystick/dp/B01NACKLKO/ref=sr_1_3?ie=UTF8&qid=1504805344&sr=8-3&keywords=Acgam)
     * Good: Cheap, classic VR Controller design, cross-platform
     * Bad: Medium Brand, Medium reviews on Amazon
-* (ATETION)[https://www.amazon.com/ATETION-Universal-Controller-Smartphones-Compatible/dp/B071G2QC6Z/ref=sr_1_7?ie=UTF8&qid=1504804406&sr=8-7&keywords=vr+bluetooth+controller+ios)
+* [ATETION](https://www.amazon.com/ATETION-Universal-Controller-Smartphones-Compatible/dp/B071G2QC6Z/ref=sr_1_7?ie=UTF8&qid=1504804406&sr=8-7&keywords=vr+bluetooth+controller+ios)
     * Good: Cheap, cross-platform, good reviews
     * Bad: Off Brand, seems like a generic of Kingear
