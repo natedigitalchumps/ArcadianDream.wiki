@@ -20,6 +20,9 @@ Here is a list of possible Mobile VR Controllers.
 * [Kingear VR Controller 2](https://www.amazon.com/KINGEAR-Wireless-Bluetooth-Gamepad-Controller/dp/B074HBHC81/ref=sr_1_5?ie=UTF8&qid=1504804640&sr=8-5&keywords=vr+bluetooth+controller+ios)
     * Good: Cheap, Cross-Platform, good reviews on Amazon, doubles as game controller
     * Bad: Off Brand.
+* [Virtoba VR-Park](http://www.virtoba.com/products/bluetooth-controller)
+    * Good: Cheap, Cross-Platform
+    * Bad: Medium Brand, Medium reviews on Amazon
 
 
 * Other (Just quick search I have found, need to break down)
