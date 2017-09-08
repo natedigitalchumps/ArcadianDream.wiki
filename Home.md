@@ -4,6 +4,6 @@ Welcome to the ArcadianDream wiki!
 
 [Unity Plugins In Use](https://github.com/ForeverTangent/ArcadianDream/wiki/Unity-Plugin-Reference.)
 
-[List of VR Controllers](https://github.com/ForeverTangent/ArcadianDream/wiki/List-of-Possible-VR-Controllers-for-Mobil.)
+[List of Possible VR Controllers](https://github.com/ForeverTangent/ArcadianDream/wiki/List-of-Possible-VR-Controllers-for-Mobil.)
 
 [List of Available Devices](https://github.com/ForeverTangent/ArcadianDream/wiki/List-of-Available-Devices)
