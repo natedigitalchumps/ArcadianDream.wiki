@@ -19,4 +19,8 @@
 
 ## Workflow dependencies:
 
-[GitHub and Unity Info](http://www.studica.com/blog/how-to-setup-github-with-unity-step-by-step-instructions)
+* [GitHub and Unity Info](http://www.studica.com/blog/how-to-setup-github-with-unity-step-by-step-instructions)
+
+* [Check for Unity Plugins](https://github.com/ForeverTangent/ArcadianDream/wiki/Unity-Plugin-Reference.)
+
+(This is probably no needed, as Plugins are bundled with Unity Projects, But referencing here just in case.)
