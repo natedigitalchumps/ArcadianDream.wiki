@@ -11,7 +11,9 @@
     * Get [Unity3D](https://unity3d.com)
 
 
-## [Getting Started with Unity, Google Cardboard, and iOS](https://www.raywenderlich.com/116805/make-vr-game-unity-google-cardboard)
+## Project Setups:
+
+* [Getting Started with Unity, Google Cardboard, and iOS](https://www.raywenderlich.com/116805/make-vr-game-unity-google-cardboard)
 
 ## Workflow dependencies:
 
