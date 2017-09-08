@@ -1,6 +1,7 @@
 
 # *INFO DUMP* 
-* (Dump any info, clean up later, but dump all info, no matter how small)
+
+(Dump any info, clean up later, but dump all info, no matter how small)
 
 ## Prerequisites:
 
