@@ -4,11 +4,11 @@
 Prerequisites:
 
 * Platforms dependencies
-** If iOS -> Get [XCode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
-** If Android -> Get [Android Studio](https://developer.android.com/studio/index.html)
+    ** If iOS -> Get [XCode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
+    ** If Android -> Get [Android Studio](https://developer.android.com/studio/index.html)
 
 * Environment dependencies
-** Get [Unity3D](https://unity3d.com)
+    ** Get [Unity3D](https://unity3d.com)
 
 
 [Getting Started withe Google Cardboard - iOS](https://www.raywenderlich.com/116805/make-vr-game-unity-google-cardboard)
