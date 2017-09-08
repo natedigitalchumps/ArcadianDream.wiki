@@ -1,7 +1,7 @@
 
-*INFO DUMP*
+# *INFO DUMP*
 
-Prerequisites:
+## Prerequisites:
 
 * Platforms dependencies
     * If iOS -> Get [XCode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
@@ -13,6 +13,6 @@ Prerequisites:
 
 [Getting Started with Unity, Google Cardboard, and iOS](https://www.raywenderlich.com/116805/make-vr-game-unity-google-cardboard)
 
-Workflow dependencies:
+## Workflow dependencies:
 
 [GitHub and Unity Info](http://www.studica.com/blog/how-to-setup-github-with-unity-step-by-step-instructions)
