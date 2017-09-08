@@ -4,4 +4,5 @@ This is just a list of who has what personal devices (for possible testing purpo
 
 ### Stan
 
-iPhone 6/10, iPhone 6s/10.3.3
+* iPhone 6/10.3.2
+* iPhone 6s/10.3.3
