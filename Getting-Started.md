@@ -5,6 +5,8 @@
 
 [Getting Started Video](https://www.youtube.com/watch?v=g9pSnkbvE2k)
 
+[Important Stuff regarding the GoogleMainViewer](https://stackoverflow.com/questions/44463666/google-cardboard-sdk-not-containing-gvrviewermain)
+
 ## Prerequisites:
 
 * Platforms dependencies
