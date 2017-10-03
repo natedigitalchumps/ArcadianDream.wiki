@@ -3,6 +3,8 @@
 
 (Dump any info, clean up later, but dump all info, no matter how small)
 
+[Getting Started Video](https://www.youtube.com/watch?v=Pgvpj63823Q)
+
 ## Prerequisites:
 
 * Platforms dependencies
