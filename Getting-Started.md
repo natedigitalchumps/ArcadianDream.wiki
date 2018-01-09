@@ -21,6 +21,8 @@
 
 * [Google's Getting Started with Unity Cardboard](https://developers.google.com/vr/develop/unity/get-started)
 
+* [Getting Started Video](https://www.youtube.com/watch?v=Br88TOLSmgI)
+
 * [Getting Started with Unity, Google Cardboard, and iOS](https://www.raywenderlich.com/116805/make-vr-game-unity-google-cardboard)
 
 ## Workflow dependencies:
