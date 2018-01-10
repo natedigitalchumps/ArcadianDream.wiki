@@ -12,6 +12,7 @@
 * Platforms dependencies
     * If iOS -> Get [XCode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
     * If Android -> Get [Android Studio](https://developer.android.com/studio/index.html)
+        * [Unity Android Instructions](https://docs.unity3d.com/Manual/android-sdksetup.html)
 
 * Environment dependencies
     * Get [Unity3D](https://unity3d.com)
