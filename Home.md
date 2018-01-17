@@ -8,4 +8,4 @@ Welcome to the ArcadianDream wiki!
 
 [List of Available Devices](https://github.com/ForeverTangent/ArcadianDream/wiki/List-of-Available-Devices)
 
-[Dev Phones Info]()
+[Dev Phones Info](https://github.com/ForeverTangent/ArcadianDream/wiki/Development-Phone-INFO)
