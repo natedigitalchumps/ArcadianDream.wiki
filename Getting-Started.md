@@ -14,6 +14,11 @@
     * If Android -> Get [Android Studio](https://developer.android.com/studio/index.html)
         * [Unity Android Instructions](https://docs.unity3d.com/Manual/android-sdksetup.html)
 
+* Other
+
+[Occulus Gear VR Setup](https://support.oculus.com/guides/gear-vr/latest/concepts/gsg-b-sw-software-setup/)
+
+
 * Environment dependencies
     * Get [Unity3D](https://unity3d.com)
 
