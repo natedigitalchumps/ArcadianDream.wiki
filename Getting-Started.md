@@ -38,3 +38,7 @@
 * [Check for Unity Plugins](https://github.com/ForeverTangent/ArcadianDream/wiki/Unity-Plugin-Reference.)
 
 (This is probably no needed, as Plugins are bundled with Unity Projects, But referencing here just in case.)
+
+## IMPORTANT STUFF
+
+* [Regarding Gear VR Input and whatever](https://developer.oculus.com/blog/unitys-ui-system-in-vr/)
