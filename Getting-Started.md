@@ -22,7 +22,7 @@ You need information on these pages, look over the pages and I am going to list 
 
 [Oculus - Preparing for Mobile Development](https://developer.oculus.com/documentation/unity/latest/concepts/unity-mobileprep/)
 
-[Oculus Gear VR Setup](https://support.oculus.com/guides/gear-vr/latest/concepts/gsg-b-sw-software-setup/)
+[Oculus - Gear VR Setup](https://support.oculus.com/guides/gear-vr/latest/concepts/gsg-b-sw-software-setup/)
 
 [Oculus - Adding Gear VR Controller Support to Unity's UI](https://developer.oculus.com/blog/adding-gear-vr-controller-support-to-unitys-ui/)
 
