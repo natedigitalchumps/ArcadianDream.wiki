@@ -45,25 +45,11 @@ You need information on these pages, look over the pages and I am going to list 
     2. Follow the instructions in the links above to modify the headset's view camera for trackspace  for the Oculus SDK.
 
 
-
-
-
-
-## Project Setups:
-
-* [Google's Getting Started with Unity Cardboard](https://developers.google.com/vr/develop/unity/get-started)
-
-* [Getting Started Video](https://www.youtube.com/watch?v=Br88TOLSmgI)
-
-* [Getting Started with Unity, Google Cardboard, and iOS](https://www.raywenderlich.com/116805/make-vr-game-unity-google-cardboard)
-
 ## Workflow dependencies:
 
 * [GitHub and Unity Info](http://www.studica.com/blog/how-to-setup-github-with-unity-step-by-step-instructions)
 
-* [Check for Unity Plugins](https://github.com/ForeverTangent/ArcadianDream/wiki/Unity-Plugin-Reference.)
-
-(This is probably no needed, as Plugins are bundled with Unity Projects, But referencing here just in case.)
+* [Check for Unity Plugins](https://github.com/ForeverTangent/ArcadianDream/wiki/Unity-Plugin-Reference.)  This is probably nor needed, as Plugins are bundled with Unity Projects, But referencing here just in case.
 
 ## IMPORTANT STUFF
 
