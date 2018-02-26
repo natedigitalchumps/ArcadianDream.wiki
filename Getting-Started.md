@@ -18,7 +18,7 @@ Now at this point, you might be wondering where to look for information on how t
 
 ### Oculus Specific Pages
 
-You need information on these pages:
+You need information on these pages, look over the pages and I am going to list the information you need to watch for before.
 
 [Oculus - Preparing for Mobile Development](https://developer.oculus.com/documentation/unity/latest/concepts/unity-mobileprep/)
 
@@ -32,15 +32,17 @@ You need information on these pages:
 
 [Oculus - Unity Getting Started Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-gsg/) *This page is good for reference but not core.
 
+#### The Important things to note from the above links.
+
+1. For your own sanity, do not download the Oculus Utilities from Oculus, use the one on the Unity store. They are free and update the libraries for you.  The specific asset in the store you need is the [Oculus Integration](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) asset.  Use that link to get 'em.
+
+(There is a Oculus Sample Framework, you can study if you want, but I strongly suggest just sticking to the Unity3D VR Samples, with the Oculus modification instructions from above.)
+
+2. You must have a 'OCULUS SIGNATURE FILES (osig)' in the Assets->Plugins->Android->Assets folder in order to use the Oculus SDK with Android and everything.  There is a osig file in the depot in the 'Oculus Signature File' folder but if you need to generate a new one go [here](https://dashboard.oculus.com/tools/osig-generator/).
 
 
 
 
-
-
-
-* Environment dependencies
-    * Get [Unity3D](https://unity3d.com)
 
 
 ## Project Setups:
