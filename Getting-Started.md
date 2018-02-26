@@ -51,6 +51,5 @@ You need information on these pages, look over the pages and I am going to list 
 
 * [Check for Unity Plugins](https://github.com/ForeverTangent/ArcadianDream/wiki/Unity-Plugin-Reference.)  - This is probably not needed, as Plugins are bundled with Unity Projects, But referencing here just in case.
 
-## IMPORTANT STUFF
 
-* [Regarding Gear VR Input and whatever](https://developer.oculus.com/blog/unitys-ui-system-in-vr/)
+All this basically sets up your environment.  After this, you are up to you and your imagination on what you want to build.
