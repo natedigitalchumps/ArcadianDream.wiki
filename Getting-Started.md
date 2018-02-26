@@ -40,6 +40,12 @@ You need information on these pages, look over the pages and I am going to list 
 
 2. You must have a 'OCULUS SIGNATURE FILES (osig)' in the Assets->Plugins->Android->Assets folder in order to use the Oculus SDK with Android and everything.  There is a osig file in the depot in the 'Oculus Signature File' folder but if you need to generate a new one go [here](https://dashboard.oculus.com/tools/osig-generator/).
 
+3. In terms of Scripting the biggest changes you need to make are two things.
+
+  1. In building a VR World for Gear VR, if you need to replace Unity's default 'Standalone Input Module' and 'Touch Input Module' scripts with the Oculus 'OVR Input Module' Script to use the Gear VR controller with a world.
+
+  2. Follow the instructions in the links above to modify the headset's view camera for trackspace  for the Oculus SDK.
+
 
 
 
