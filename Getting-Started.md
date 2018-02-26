@@ -22,19 +22,21 @@ You need information on these pages:
 
 [Oculus - Preparing for Mobile Development](https://developer.oculus.com/documentation/unity/latest/concepts/unity-mobileprep/)
 
+[Occulus Gear VR Setup](https://support.oculus.com/guides/gear-vr/latest/concepts/gsg-b-sw-software-setup/)
+
 [Oculus - Adding Gear VR Controller Support to Unity's UI](https://developer.oculus.com/blog/adding-gear-vr-controller-support-to-unitys-ui/)
 
 [Oculus - Unity's UI System in VR](https://developer.oculus.com/blog/unitys-ui-system-in-vr/)
 
-[Oculus Utilities for Unity](https://developer.oculus.com/documentation/unity/latest/concepts/unity-utilities-overview/#unity-utilities-overview) *(More on this one below)
+[Oculus - Utilities for Unity](https://developer.oculus.com/documentation/unity/latest/concepts/unity-utilities-overview/#unity-utilities-overview) *(More on this one below)
 
-[Oculus Unity Getting Started Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-gsg/)
-
-[Oculus - Unity's UI System in VR](https://developer.oculus.com/blog/unitys-ui-system-in-vr/)
+[Oculus - Unity Getting Started Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-gsg/) *This page is good for reference but not core.
 
 
 
-[Occulus Gear VR Setup](https://support.oculus.com/guides/gear-vr/latest/concepts/gsg-b-sw-software-setup/)
+
+
+
 
 
 * Environment dependencies
