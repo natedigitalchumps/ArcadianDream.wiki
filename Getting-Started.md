@@ -12,9 +12,27 @@ Before you make or build everything you have to install a bunch of IDEs.
 3. Since we are Building for Samsung Gear VR which is Android Based you then must install [Android Studio](https://developer.android.com/studio/index.html).
 4. Finally, Install [Unity3D](https://unity3d.com)
 
+* Tutorial Guide.
+
+Now at this point, you might be wondering where to look for information on how to get started developing.  There is the Unity3D Tutorials, the Samsung Gear VR Tutorials, and finally the Oculus Tutorials.  In general, you want to use the [Oculus Tutorials](https://developer.oculus.com/develop/), with the [Unity3D Tutorials](https://unity3d.com/learn), the the full truth is you need select information from the Oculus site to compliment the Unity3D guides.
+
+** Oculus Specific Pages
+
+You need information on these pages:
+
+[Oculus - Preparing for Mobile Development](https://developer.oculus.com/documentation/unity/latest/concepts/unity-mobileprep/)
+
+[Oculus - Adding Gear VR Controller Support to Unity's UI](https://developer.oculus.com/blog/adding-gear-vr-controller-support-to-unitys-ui/)
+
+[Oculus - Unity's UI System in VR](https://developer.oculus.com/blog/unitys-ui-system-in-vr/)
+
+[Oculus Utilities for Unity](https://developer.oculus.com/documentation/unity/latest/concepts/unity-utilities-overview/#unity-utilities-overview) *(More on this one below)
+
+[Oculus Unity Getting Started Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-gsg/)
+
+[Oculus - Unity's UI System in VR](https://developer.oculus.com/blog/unitys-ui-system-in-vr/)
 
 
-* Other
 
 [Occulus Gear VR Setup](https://support.oculus.com/guides/gear-vr/latest/concepts/gsg-b-sw-software-setup/)
 
