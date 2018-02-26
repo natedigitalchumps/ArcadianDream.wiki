@@ -1,9 +1,4 @@
 
-# *INFO DUMP* 
-
-(Dump any info, clean up later, but dump all info, no matter how small)
-
-
 ## Prerequisites:
 
 Before you make or build everything you have to install a bunch of IDEs.
@@ -59,3 +54,9 @@ You need information on these pages, look over the pages and I am going to list 
 
 
 All this basically sets up your environment.  After this, you are up to you and your imagination on what you want to build.
+
+
+
+# *INFO DUMP AREA* 
+
+(Dump any info, clean up later, but dump all info, no matter how small)
