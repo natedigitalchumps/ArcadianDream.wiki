@@ -3,6 +3,7 @@
 
 (Dump any info, clean up later, but dump all info, no matter how small)
 
+
 ## Prerequisites:
 
 Before you make or build everything you have to install a bunch of IDEs.
@@ -12,9 +13,13 @@ Before you make or build everything you have to install a bunch of IDEs.
 3. Since we are building for Samsung Gear VR which is Android Based you then must install [Android Studio](https://developer.android.com/studio/index.html).
 4. Finally, install [Unity3D](https://unity3d.com).
 
+
 ## Tutorial Guide.
 
 Now at this point, you might be wondering where to look for information on how to get started developing.  There is the Unity3D Tutorials, the Samsung Gear VR Tutorials, and finally the Oculus Tutorials.  In general, you want to use the [Oculus Tutorials](https://developer.oculus.com/develop/), with the [Unity3D Tutorials](https://unity3d.com/learn), the the full truth is you need select information from the Oculus site to compliment the Unity3D guides.
+
+I admit it is a little confusing.  You basically, want to follow the Unity development practices and supplement the information with how to build for use the Samsung Oculus Gear VR SDK equipment.
+
 
 ### Oculus Specific Pages
 
@@ -31,6 +36,7 @@ You need information on these pages, look over the pages and I am going to list 
 [Oculus - Utilities for Unity](https://developer.oculus.com/documentation/unity/latest/concepts/unity-utilities-overview/#unity-utilities-overview) *(More on this one below)
 
 [Oculus - Unity Getting Started Guide](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-gsg/) *This page is good for reference but not core.
+
 
 #### The Important things to note from the above links.
 
