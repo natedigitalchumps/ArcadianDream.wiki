@@ -3,11 +3,12 @@
 
 (Dump any info, clean up later, but dump all info, no matter how small)
 
-[Getting Started Video](https://www.youtube.com/watch?v=g9pSnkbvE2k)
-
-[Important Stuff regarding the GoogleMainViewer](https://stackoverflow.com/questions/44463666/google-cardboard-sdk-not-containing-gvrviewermain)
-
 ## Prerequisites:
+
+Before you make or build everything you have to install a bunch of IDEs.
+
+If you are on a Mac you must install [XCode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12).
+
 
 * Platforms dependencies
     * If iOS -> Get [XCode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
