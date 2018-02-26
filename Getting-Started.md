@@ -34,17 +34,15 @@ You need information on these pages, look over the pages and I am going to list 
 
 #### The Important things to note from the above links.
 
-1. For your own sanity, do not download the Oculus Utilities from Oculus, use the one on the Unity store. They are free and update the libraries for you.  The specific asset in the store you need is the [Oculus Integration](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) asset.  Use that link to get 'em.
-
-(There is a Oculus Sample Framework, you can study if you want, but I strongly suggest just sticking to the Unity3D VR Samples, with the Oculus modification instructions from above.)
+1. For your own sanity, do not download the Oculus Utilities from Oculus, use the one on the Unity store. They are free and update the libraries for you.  The specific asset in the store you need is the [Oculus Integration](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) asset.  Use that link to get 'em.  (There is a Oculus Sample Framework, you can study if you want, but I strongly suggest just sticking to the Unity3D VR Samples, with the Oculus modification instructions from above.)
 
 2. You must have a 'OCULUS SIGNATURE FILES (osig)' in the Assets->Plugins->Android->Assets folder in order to use the Oculus SDK with Android and everything.  There is a osig file in the depot in the 'Oculus Signature File' folder but if you need to generate a new one go [here](https://dashboard.oculus.com/tools/osig-generator/).
 
 3. In terms of Scripting the biggest changes you need to make are two things.
 
-  1. In building a VR World for Gear VR, if you need to replace Unity's default 'Standalone Input Module' and 'Touch Input Module' scripts with the Oculus 'OVR Input Module' Script to use the Gear VR controller with a world.
+    1. In building a VR World for Gear VR, if you need to replace Unity's default 'Standalone Input Module' and 'Touch Input Module' scripts with the Oculus 'OVR Input Module' Script to use the Gear VR controller with a world.
 
-  2. Follow the instructions in the links above to modify the headset's view camera for trackspace  for the Oculus SDK.
+    2. Follow the instructions in the links above to modify the headset's view camera for trackspace  for the Oculus SDK.
 
 
 
