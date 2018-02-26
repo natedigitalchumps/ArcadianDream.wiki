@@ -22,7 +22,7 @@ You need information on these pages, look over the pages and I am going to list 
 
 [Oculus - Preparing for Mobile Development](https://developer.oculus.com/documentation/unity/latest/concepts/unity-mobileprep/)
 
-[Occulus Gear VR Setup](https://support.oculus.com/guides/gear-vr/latest/concepts/gsg-b-sw-software-setup/)
+[Oculus Gear VR Setup](https://support.oculus.com/guides/gear-vr/latest/concepts/gsg-b-sw-software-setup/)
 
 [Oculus - Adding Gear VR Controller Support to Unity's UI](https://developer.oculus.com/blog/adding-gear-vr-controller-support-to-unitys-ui/)
 
@@ -49,7 +49,7 @@ You need information on these pages, look over the pages and I am going to list 
 
 * [GitHub and Unity Info](http://www.studica.com/blog/how-to-setup-github-with-unity-step-by-step-instructions)
 
-* [Check for Unity Plugins](https://github.com/ForeverTangent/ArcadianDream/wiki/Unity-Plugin-Reference.)  This is probably nor needed, as Plugins are bundled with Unity Projects, But referencing here just in case.
+* [Check for Unity Plugins](https://github.com/ForeverTangent/ArcadianDream/wiki/Unity-Plugin-Reference.)  - This is probably not needed, as Plugins are bundled with Unity Projects, But referencing here just in case.
 
 ## IMPORTANT STUFF
 
