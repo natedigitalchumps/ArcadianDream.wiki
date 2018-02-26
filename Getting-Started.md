@@ -7,13 +7,12 @@
 
 Before you make or build everything you have to install a bunch of IDEs.
 
-If you are on a Mac you must install [XCode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12).
+1. If you are on a Mac you must install [XCode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) first.
+2. Whether you are on Mac or PC you then must install [Visual Studio](https://code.visualstudio.com)
+3. Since we are Building for Samsung Gear VR which is Android Based you then must install [Android Studio](https://developer.android.com/studio/index.html).
+4. Finally, Install [Unity3D](https://unity3d.com)
 
 
-* Platforms dependencies
-    * If iOS -> Get [XCode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
-    * If Android -> Get [Android Studio](https://developer.android.com/studio/index.html)
-        * [Unity Android Instructions](https://docs.unity3d.com/Manual/android-sdksetup.html)
 
 * Other
 
